@@ -18,3 +18,16 @@
 ```
 
 ![18](https://github.com/thekarenovich/improved_web_page_psql/blob/master/asserts/18.png) 
+
+```
+Кстати, стоит заметить, что пользователь, не являющиеся автором конкретной записи, то есть
+будь он анонимным или зарегестрированным, не способен ее изменять или убирать.
+```
+
+![19](https://github.com/thekarenovich/improved_web_page_psql/blob/master/asserts/19.png) 
+
+```
+Надеюсь, вам понравилось это небольшое преставление о данном проекте. 
+Автор: Хачатрян Эрик Каренович (thekarenovich)
+```
+
