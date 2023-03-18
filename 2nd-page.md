@@ -16,5 +16,3 @@
 
 ![4](https://github.com/thekarenovich/improved_web_page_psql/blob/master/asserts/4.png) 
 
-```
-а также доступность ссылок, поскольку смышленный анонимный пользователь может попробовать
